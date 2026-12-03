@@ -1,34 +1,31 @@
-## Hi there 👋
+# Hi, I'm Madasu Saimanikanta
 
-<!--
-**MadasuSaimanikanta/MadasuSaimanikanta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science and Engineering (AI & ML) graduate interested in Software Engineering, Full-Stack Development, System Design, and Generative AI.
 
-Here are some ideas to get you started:
+I enjoy building end-to-end applications, integrating AI into practical workflows, and exploring how software systems are designed, secured, and deployed.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
 
-<!-- # Hey there! 👋 -->
+- **[ChronoPilot](https://github.com/MadasuSaimanikanta/ChronoPilot)** — An agentic AI calendar assistant featuring natural language scheduling, Google Calendar integration, persistent memory, and real-time responses. Deployed on AWS EC2.
+- **[CodeForge](https://github.com/MadasuSaimanikanta/CODEFORGE-)** — A full-stack coding platform with online code execution, AI-powered coding assistance, solution evaluation, and dedicated user and admin portals.
+- **[QuickBite](https://github.com/MadasuSaimanikanta/QUICKBITE)** — A full-stack food ordering platform with customer, restaurant owner, and admin workflows.
 
-I'm **Madasu Saimanikanta**, a Full-Stack Developer from India.
+### Technical Skills
 
-I enjoy building web applications that solve real-world problems and exploring how AI can make them smarter.
+- **Languages:** JavaScript, TypeScript, Python, C, C++
+- **Frontend:** React.js, Next.js, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs, OAuth 2.0, JWT
+- **Databases:** PostgreSQL, MongoDB, Redis, LibSQL
+- **Generative AI:** LLMs, AI Agents, Tool Calling, MCP, Mastra, Groq, Gemini API
+- **System Design:** HLD, LLD, Distributed Systems, Caching, Microservices
+- **Cloud & Tools:** AWS, Docker, Nginx, PM2, Git, GitHub, Postman
 
-Right now, I'm working on **[CODEFORGE](https://github.com/MadasuSaimanikanta/CODEFORGE-)** — a LeetCode-inspired coding platform featuring Judge0, Redis, JWT authentication, rate limiting, and Gemini AI. I also built **[QUICKBITE](https://github.com/MadasuSaimanikanta/QUICKBITE)**, a full-stack food ordering platform with role-based access and restaurant management.
+### Achievements
 
-My go-to tech stack is **React, Node.js, Express.js, MongoDB, Redis, and JavaScript**.
+- Solved 370+ Data Structures and Algorithms problems across LeetCode and GeeksforGeeks.
+- Qualified GATE 2026 (Computer Science) with a score of 500.
 
-Feel free to explore my pinned repositories—they're where I share what I'm building and learning.
+### Let's Connect
 
-### Let's connect
-
-* 💼 LinkedIn: https://www.linkedin.com/in/saimanikanta-madasu/
-* 📧 Email: [saimanikantamadasu01@gmail.com](mailto:saimanikantamadasu01@gmail.com)
-* 🌐 Portfolio: *Coming Soon*
+- [LinkedIn](https://www.linkedin.com/in/saimanikanta-madasu/)
+- [Email](mailto:saimanikantamadasu01@gmail.com)
